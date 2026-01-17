@@ -1,0 +1,42 @@
+# SIMA-Inspired Minecraft Agent
+# Core dependencies for the project
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+pytorch-lightning>=2.0.0
+
+# Transformers and NLP
+transformers>=4.30.0
+tokenizers>=0.13.0
+
+# Minecraft Environment
+minerl>=0.4.4
+gymnasium>=0.28.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=9.5.0
+opencv-python>=4.7.0
+
+# Configuration
+omegaconf>=2.3.0
+hydra-core>=1.3.0
+
+# Experiment Tracking
+wandb>=0.15.0
+
+# Utilities
+tqdm>=4.65.0
+einops>=0.6.0
+rich>=13.0.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0
+
+# Development
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.3.0
